@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box}
+body{margin:0;background:#070c15;color:#e7f2ff;font-family:Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.app{min-height:100dvh;max-width:480px;margin:auto;padding-bottom:92px;background:linear-gradient(180deg,#091323,#060b14 48%);overflow-x:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 16px 12px;border-bottom:1px solid #17283b}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border:1px solid #26d5ff;border-radius:8px;color:#27d7ff;display:grid;place-items:center;font:700 22px Rajdhani;box-shadow:0 0 15px #10c8ff2b}
+.brand b{font:700 14px Rajdhani;letter-spacing:1.6px;display:block}
+.brand small{font-size:8px;letter-spacing:1px;color:#75869d;display:block;margin-top:2px}
+.rankpill,.tag{border:1px solid #234c67;border-radius:20px;padding:4px 9px;color:#5cdcff;font-size:9px;letter-spacing:1px}
+main{padding:0 16px}
+.hero{margin:16px 0;padding:18px;border:1px solid #173a56;border-radius:17px;background:radial-gradient(ellipse at 95% 10%,#0d3453 0,transparent 52%),linear-gradient(140deg,#101c30,#09101c)}
+.heroTop{display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font-size:10px;color:#5ad9ff;letter-spacing:1.8px;display:block}
+.level{font:700 15px Rajdhani;color:#67dcff}
+h1{font:700 34px Rajdhani;line-height:1.05;margin:10px 0 16px}
+h1 em{font-style:normal;color:#59d7ff;text-shadow:0 0 20px #29a9ff45}
+h2{font:700 18px Rajdhani;margin:0}
+h3{font:700 16px Rajdhani;margin:6px 0}
+.xptext{display:flex;justify-content:space-between;font-size:9px;letter-spacing:1px;color:#91a5bc}
+.xptext span{color:#d8efff}
+.xpbar,.attrbar{height:6px;background:#1b2d40;border-radius:8px;overflow:hidden;margin-top:8px}
+.xpbar i,.attrbar i{display:block;height:100%;background:linear-gradient(90deg,#0788f9,#4ae6ff);border-radius:8px;box-shadow:0 0 12px #36d5ff66}
+.heroStats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+.heroStats div{display:flex;flex-direction:column;gap:4px}
+.heroStats small,.profileStats small{color:#7c91a8;font-size:9px;letter-spacing:1px}
+.heroStats strong{font:700 16px Rajdhani;display:flex;align-items:center;gap:4px}
+.section{margin:20px 0}
+.heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.mission,.questcard{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:#0c1726;border:1px solid #182d42;border-radius:13px;padding:13px;color:#e9f5ff}
+.iconbox{background:#102c42;border:1px solid #1d5b7b;color:#48d8ff;border-radius:10px;width:42px;height:42px;display:grid;place-items:center;flex-shrink:0}
+.missiontxt{flex:1}
+.missiontxt b,.questcard b{font-size:13px}
+.missiontxt small,.questcard small,.exercise small,.rankrow small{display:block;color:#8295a9;font-size:10px;margin-top:4px}
+.minirow{display:flex;gap:12px;margin-top:8px;font-size:10px;color:#53d8ff;flex-wrap:wrap}
+.attributes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.attr{background:#0b1523;border:1px solid #182b40;border-radius:10px;padding:11px}
+.attrhead{display:flex;justify-content:space-between;font:700 13px Rajdhani}
+.attrhead b{color:#8da3ba}
+.attrbar{height:4px;margin-top:8px}
+.questcard{margin-bottom:10px}
+.questcard>svg{color:#54d6ff;flex-shrink:0}
+.questcard div{flex:1}
+.reward{font-size:10px;color:#50d6ff;white-space:nowrap}
+.pageTitle{padding:8px 0 4px}
+.pageTitle h1{margin:8px 0}
+.muted{color:#8398ad;font-size:12px;line-height:1.45}
+.exerciseList{margin:12px 0}
+.exercise{display:flex;align-items:flex-start;gap:12px;padding:12px 4px;border-bottom:1px solid #142436;color:#e7f2ff}
+.exercise>div:nth-child(2){flex:1}
+.exercise b{font-size:13px}
+.exerciseNum{color:#56d9ff;font:700 15px Rajdhani;padding-top:2px}
+.overloadNote{color:#5ad9ff !important}
+.primary,.secondary{width:100%;border:0;border-radius:12px;padding:14px;font:700 13px Rajdhani;letter-spacing:1px;display:flex;justify-content:center;align-items:center;gap:8px;cursor:pointer}
+.primary{background:linear-gradient(90deg,#087ff1,#29c9ff);color:#04101b;box-shadow:0 5px 25px #0d8bff27}
+.secondary{background:#111c2b;border:1px solid #26394d;color:#8ba1b8}
+.timerBtn{background:#16293c;color:#80e7ff;border:1px solid #235271;border-radius:8px;padding:7px 10px;font-size:11px;cursor:pointer}
+.world{background:#0c1b2a;border:1px solid #1d425c;padding:14px;border-radius:12px;margin:12px 0}
+.world b{color:#57d9ff;font:700 14px Rajdhani;display:block}
+.world small{color:#8499ad;font-size:10px;display:block;margin-top:4px}
+.ranklist{border:1px solid #172a3e;border-radius:12px;overflow:hidden;background:#0a1421}
+.rankrow{display:flex;align-items:center;gap:11px;padding:12px;border-bottom:1px solid #16283a}
+.playerRow{background:#0f2438;border-left:3px solid #35d5ff}
+.rankno{font:700 16px Rajdhani;color:#53d7ff;width:22px}
+.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#173047;border:1px solid #276186;color:#61dbff;font:700 15px Rajdhani;flex-shrink:0}
+.rankrow div{flex:1}
+.rankrow b{font-size:12px}
+.rankrow>strong{font-size:11px;color:#5ad9ff}
+.notice{font-size:11px;line-height:1.5;color:#869aaf;background:#0c1725;border:1px solid #1b2b3e;padding:12px;border-radius:10px;margin-top:12px}
+.profilecard{text-align:center;padding:20px;background:#0c1826;border:1px solid #1c344c;border-radius:14px}
+.profileAvatar{width:60px;height:60px;border:2px solid #4bd8ff;border-radius:18px;margin:auto;display:grid;place-items:center;font:700 30px Rajdhani;color:#52d8ff;background:#102b40;flex-shrink:0}
+.profilecard h2{margin:10px 0 4px}
+.profilecard p{font-size:11px;color:#8298ad;margin:4px 0}
+.profileStats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0}
+.profileStats div{padding:12px 5px;text-align:center;background:#0d1826;border:1px solid #1a2c3e;border-radius:10px}
+.profileStats strong{display:block;font:700 19px Rajdhani;margin-top:4px}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:480px;margin:auto;display:flex;justify-content:space-around;background:#09111df2;border-top:1px solid #1b2d40;padding:10px 4px max(10px,env(safe-area-inset-bottom));backdrop-filter:blur(14px);z-index:20}
+nav button{border:0;background:transparent;color:#74889e;display:flex;flex-direction:column;align-items:center;gap:4px;padding:5px 8px;min-width:54px;cursor:pointer}
+nav button.active{color:#53d9ff}
+nav small{font-size:9px}
+
+/* Extended UI components */
+.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mb12{margin-bottom:12px}
+.rowBtns{display:flex;gap:10px}
+.rowBtnsCompact{display:flex;gap:8px;align-items:center}
+.iconBtn{background:#101e2e;border:1px solid #203952;color:#7edfff;border-radius:8px;padding:7px;display:grid;place-items:center;cursor:pointer}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fieldLabel{display:block;font-size:10px;letter-spacing:1.2px;color:#7c97b0;margin:12px 0 6px}
+.inputField{width:100%;background:#0a1420;border:1px solid #1e354c;color:#e7f2ff;border-radius:10px;padding:11px 12px;font-size:13px;outline:none}
+.pillRow{display:flex;gap:8px}
+.pillBtn{flex:1;background:#0c1726;border:1px solid #1d354d;color:#8ba3ba;border-radius:10px;padding:9px 10px;font-size:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:4px}
+.pillBtn.selected{border-color:#35d5ff;color:#5ce0ff;background:#10283d}
+.stackList{display:flex;flex-direction:column;gap:8px}
+.choiceRow{display:flex;justify-content:space-between;align-items:center;text-align:left;background:#0c1726;border:1px solid #1c3247;color:#e7f2ff;border-radius:11px;padding:12px;cursor:pointer}
+.choiceRow.selected{border-color:#35d5ff;background:#0f253a}
+.choiceRow small{display:block;color:#8297ac;font-size:10px;margin-top:3px}
+.customEqGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.onboardWrap{padding:20px 16px}
+.onboardTop{margin-bottom:18px}
+.onboardCard{background:#0b1523;border:1px solid #19324a;border-radius:16px;padding:18px}
+.systemInitBox{text-align:center;padding:20px 14px}
+.systemBadge{width:56px;height:56px;border-radius:16px;border:1px solid #2fd4ff;background:#0f293e;display:grid;place-items:center;margin:0 auto 14px}
+.analysisBox{background:#0c1828;border:1px solid #1b3f5b;border-radius:13px;padding:14px}
+.analysisBox ul{margin:8px 0 0;padding-left:16px;font-size:11px;line-height:1.55;color:#a8bdd1}
+.bossCard{background:linear-gradient(145deg,#131b2e,#0b1320);border:1px solid #273c63;border-radius:14px;padding:15px}
+.bossHeader{display:flex;align-items:center;gap:12px;margin-top:10px}
+.resumeBanner{width:100%;margin-top:14px;background:#102a40;border:1px solid #30cfff;border-radius:12px;padding:12px 14px;color:#e7f2ff;display:flex;justify-content:space-between;align-items:center;text-align:left;cursor:pointer}
+.resumeBanner small{display:block;color:#88dfff;font-size:10px;margin-top:2px}
+.workoutFullscreen{padding:18px 16px 40px}
+.workoutTopBar{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.timerLive{font:700 30px Rajdhani;color:#55dcff}
+.activeExCard{background:#0c1726;border:1px solid #1b3852;border-radius:14px;padding:15px}
+.restBanner{display:flex;justify-content:space-between;align-items:center;background:#102b40;border:1px solid #2ed3ff;border-radius:11px;padding:10px 12px}
+.restBanner strong{font:700 22px Rajdhani;color:#55dcff}
+.safetyBox{background:#231812;border:1px solid #ff9c42;border-radius:12px;padding:12px;font-size:11px}
+.loggedList{display:flex;flex-wrap:wrap;gap:6px}
+.loggedChip{background:#11273b;border:1px solid #245172;border-radius:8px;padding:5px 8px;font-size:10px;color:#8be7ff}
+.levelUpBanner{background:#0f2c42;border:1px solid #35d5ff;color:#67e3ff;border-radius:10px;padding:10px;font:700 13px Rajdhani;display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px}
+.photoGateCard{background:#0b1726;border:1px solid #1f4463;border-radius:14px;padding:15px;text-align:left}
+.previewImg,.compareImg{width:100%;border-radius:10px;margin-top:8px;max-height:240px;object-fit:cover;border:1px solid #22445f}
+.chartCard{background:#0c1726;border:1px solid #192e44;border-radius:12px;padding:13px}
+.barChart{display:flex;align-items:flex-end;gap:8px;height:105px;padding-top:12px}
+.barCol{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px}
+.barFill{width:100%;max-width:22px;background:linear-gradient(180deg,#4ae6ff,#087ff1);border-radius:4px 4px 0 0}
+.barCol small{font-size:8px;color:#7c93aa}
+.photoGrid{display:flex;flex-direction:column;gap:10px}
+.photoTile{display:flex;align-items:center;gap:10px;background:#0c1726;border:1px solid #192f44;border-radius:11px;padding:9px}
+.photoTile img{width:54px;height:54px;border-radius:8px;object-fit:cover}
+.photoMeta{flex:1}
+.photoMeta b{font-size:12px;display:block}
+.photoMeta small{display:block;font-size:10px;color:#8398ad}
+.modalBackdrop{position:fixed;inset:0;background:#04080fd9;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.modalCard{width:100%;max-width:480px;max-height:90dvh;overflow-y:auto;background:#0b1523;border-top:1px solid #224766;border-radius:18px 18px 0 0;padding:18px 16px 28px}
+
+.calGrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.calCell{background:#09121e;border:1px solid #182b3f;border-radius:8px;padding:6px 2px;text-align:center;color:#74889e}
+.calCell small{display:block;font-size:8px}
+.calCell b{font:700 12px Rajdhani;display:block;margin-top:2px}
+.calCell.trained{background:#102b40;border-color:#35d5ff;color:#5ce0ff;box-shadow:0 0 10px #25c5ff26}

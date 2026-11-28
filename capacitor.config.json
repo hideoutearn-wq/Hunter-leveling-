@@ -1,0 +1,11 @@
+{
+  "appId": "com.huntersystem.app",
+  "appName": "Hunter System",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#070c15",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
